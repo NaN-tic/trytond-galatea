@@ -390,6 +390,22 @@ class GalateaUriValue(ModelSQL, ModelView):
         else:
             return getattr(self, self.type)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.uri:
+            parts.append(self.uri.rec_name)
+        if self.parameter:
+            parts.append(self.parameter.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('uri.rec_name', *clause[1:]),
+            ('parameter.rec_name', *clause[1:]),
+            ]
+
 class GalateaVisiblePage(ModelSQL, ModelView):
     '''Galatea Visible Page'''
 
