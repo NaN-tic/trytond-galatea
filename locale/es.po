@@ -991,3 +991,219 @@ msgstr "Cancelar"
 msgctxt "wizard_button:galatea.send.password,start,send:"
 msgid "Send"
 msgstr "Enviar"
+
+msgctxt "field:galatea.template,parameters:"
+msgid "Parameters"
+msgstr "Parámetros"
+
+msgctxt "field:galatea.template.parameter,allowed_models:"
+msgid "Allowed Models"
+msgstr "Modelos permitidos"
+
+msgctxt "field:galatea.template.parameter,name:"
+msgid "Name"
+msgstr "Nombre"
+
+msgctxt "field:galatea.template.parameter,required:"
+msgid "Required"
+msgstr "Obligatorio"
+
+msgctxt "field:galatea.template.parameter,template:"
+msgid "Template"
+msgstr "Plantilla"
+
+msgctxt "field:galatea.template.parameter,type:"
+msgid "Type"
+msgstr "Tipo"
+
+msgctxt "field:galatea.template.parameter,unique:"
+msgid "Unique"
+msgstr "Único"
+
+msgctxt "field:galatea.template.parameter,variable:"
+msgid "Variable"
+msgstr "Variable"
+
+msgctxt "field:galatea.template.parameter-ir.model,model:"
+msgid "Model"
+msgstr "Modelo"
+
+msgctxt "field:galatea.template.parameter-ir.model,parameter:"
+msgid "Galatea Template Parameter"
+msgstr "Parámetro de la Plantilla de Galatea"
+
+msgctxt "field:galatea.uri,values:"
+msgid "Values"
+msgstr "Valores"
+
+msgctxt "field:galatea.uri.value,boolean:"
+msgid "Boolean"
+msgstr "Booleano"
+
+msgctxt "field:galatea.uri.value,content:"
+msgid "Content"
+msgstr "Contenido"
+
+msgctxt "field:galatea.uri.value,integer:"
+msgid "Integer"
+msgstr "Entero"
+
+msgctxt "field:galatea.uri.value,parameter:"
+msgid "Parameter"
+msgstr "Parámetro"
+
+msgctxt "field:galatea.uri.value,template:"
+msgid "Template"
+msgstr "Plantilla"
+
+msgctxt "field:galatea.uri.value,text:"
+msgid "Text"
+msgstr "Texto"
+
+msgctxt "field:galatea.uri.value,type:"
+msgid "Type"
+msgstr "Tipo"
+
+msgctxt "field:galatea.uri.value,uri:"
+msgid "URI"
+msgstr "URI"
+
+msgctxt "field:party.address,email:"
+msgid "E-Mail"
+msgstr "Correo electrónico"
+
+msgctxt "field:party.address,fax:"
+msgid "Fax"
+msgstr "Fax"
+
+msgctxt "field:party.address,mobile:"
+msgid "Mobile"
+msgstr "Móvil"
+
+msgctxt "field:party.address,phone:"
+msgid "Phone"
+msgstr "Teléfono"
+
+msgctxt "model:galatea.remove.cache.start,string:"
+msgid "Galatea Remove Cache Start"
+msgstr "Inicio de la limpieza de la caché de Galatea"
+
+msgctxt "model:galatea.send.password.result,string:"
+msgid "Galatea Send Password Result"
+msgstr "Resultado del envío de Galatea"
+
+msgctxt "model:galatea.send.password.start,string:"
+msgid "Galatea Send Password Start"
+msgstr "Inicio del envío de Galatea"
+
+msgctxt "model:galatea.static.file,string:"
+msgid "Galatea Static File"
+msgstr "Ficheros estáticos para Galatea"
+
+msgctxt "model:galatea.static.folder,string:"
+msgid "Galatea Static Folder"
+msgstr "Directorios estáticos para Galatea"
+
+msgctxt "model:galatea.template,string:"
+msgid "Galatea Template"
+msgstr "Plantilla Galatea"
+
+msgctxt "model:galatea.template-ir.model,string:"
+msgid "Galatea Template - Model"
+msgstr "Plantilla Galatea - Modelo"
+
+msgctxt "model:galatea.template.parameter,string:"
+msgid "Galatea Template Parameter"
+msgstr "Parámetro de la Plantilla de Galatea"
+
+msgctxt "model:galatea.template.parameter-ir.model,string:"
+msgid "Galatea Template Parameter - Model"
+msgstr "Parámetro de plantilla de Galatea - Modelo"
+
+msgctxt "model:galatea.uri,string:"
+msgid "Galatea Uri"
+msgstr "URI de Galatea"
+
+msgctxt "model:galatea.uri.value,string:"
+msgid "Galatea Uri Value"
+msgstr "Valor del URI de Galatea"
+
+msgctxt "model:galatea.user,string:"
+msgid "Galatea User"
+msgstr "Usuarios de Galatea"
+
+msgctxt "model:galatea.user-galatea.website,string:"
+msgid "Galatea User - Galatea Website"
+msgstr "Usuario de Galatea - Sitio web"
+
+msgctxt "model:galatea.website,string:"
+msgid "Galatea Website"
+msgstr "Sitio web de Galatea"
+
+msgctxt "model:galatea.website-country.country,string:"
+msgid "Galatea Website - Country"
+msgstr "Países relacionados con el sitio web"
+
+msgctxt "model:galatea.website-currency.currency,string:"
+msgid "Galatea Website - Currency"
+msgstr "Monedas disponibles en este sitio web"
+
+msgctxt "model:galatea.website-ir.lang,string:"
+msgid "Galatea Website - Lang"
+msgstr "Relaciones de idioma de sitio web"
+
+msgctxt "model:ir.action,name:act_galatea_template_parameter_title"
+msgid "Galatea Template Parameter"
+msgstr "Parámetro de la Plantilla de Galatea"
+
+msgctxt "model:ir.action,name:act_galatea_uri_value_title"
+msgid "Galatea URI Values"
+msgstr "Valores del URI de Galatea"
+
+msgctxt "model:ir.message,text:msg_missing_user_site"
+msgid "Missing site in the \"%(user)s\" user."
+msgstr "El usuario \"%(user)s\" no tiene ningún sitio web asignado."
+
+msgctxt "model:ir.ui.menu,name:menu_galatea_template_parameter"
+msgid "Galatea Template Parameter"
+msgstr "Parámetro de la Plantilla de Galatea"
+
+msgctxt "model:ir.ui.menu,name:menu_galatea_uri_value"
+msgid "Galatea URI Values"
+msgstr "Valores del URI de Galatea"
+
+msgctxt "selection:galatea.template.parameter,type:"
+msgid "Boolean"
+msgstr "Booleano"
+
+msgctxt "selection:galatea.template.parameter,type:"
+msgid "Integer"
+msgstr "Entero"
+
+msgctxt "selection:galatea.template.parameter,type:"
+msgid "Reference"
+msgstr "Referencia"
+
+msgctxt "selection:galatea.template.parameter,type:"
+msgid "Text"
+msgstr "Texto"
+
+msgctxt "selection:galatea.uri.value,type:"
+msgid "Boolean"
+msgstr "Booleano"
+
+msgctxt "selection:galatea.uri.value,type:"
+msgid "Integer"
+msgstr "Entero"
+
+msgctxt "selection:galatea.uri.value,type:"
+msgid "Reference"
+msgstr "Referencia"
+
+msgctxt "selection:galatea.uri.value,type:"
+msgid "Text"
+msgstr "Texto"
+
+msgctxt "view:galatea.send.password.start:"
+msgid "Reset user password and send by e-mail"
+msgstr "Restablecer la contraseña del usuario y enviarla por correo"
